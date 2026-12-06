@@ -663,24 +663,18 @@
 <!-- End PEFT -->
 
 <!-- HSI Task -->
-<section class="section hero is-light">
+<section class="section hero is-light" id="parkour">
   <div class="container is-max-widescreen">
-    <div class="columns is-centered has-text-centered">
-      <div class="column is-10">
-        <h2 class="title is-3">HSI Task</h2>
-        <div class="content has-text-justified" style="margin-bottom: 1.5rem;">
-          <p>
-            We demonstrate GPC on a <strong>Human-Scene Interaction (HSI)</strong> task, where a character must navigate environments and interact naturally with terrain. GPC is able to compose learned motor skills to handle diverse parkour-style scenarios without skill-specific training from scratch.
-          </p>
-          <p class="mobile-hide" style="text-align: center; font-size: 1.1em;">
-            🎮 We have an <strong>real-time interactive demo</strong> showcased at <strong>SIGGRAPH 2026</strong> — see you there!
-          </p>
-        </div>
-        <video class="mobile-hide" autoplay muted loop playsinline preload="auto" style="width: 100%; display: block; border-radius: 8px;">
-          <source src="static/videos/hsi/parkour_web.mp4?v=2" type="video/mp4">
-        </video>
+    <div class="columns is-centered has-text-centered"><div class="column is-10">
+      <h2 class="title is-3">Parkour: Human–Scene Interaction</h2>
+      <div class="content has-text-justified">
+        <p>GPC learns a motion prior that supports terrain-aware tracking and unconditional motion generation. All emergent human-like behavior comes from this prior; for downstream parkour tasks, <strong>CoLA selects and composes its skills</strong> to control the character.</p>
+        <p>We evaluate the downstream controller <strong>zero-shot under changes in gravity, friction, and actuation</strong>, without physics domain randomization during training. Training terrain is swapped and randomly regenerated every few training steps, varying box heights and the distances between neighboring boxes.</p>
       </div>
-    </div>
+      <p style="margin: 1rem 0 1.5rem;"><a class="button is-dark is-rounded" href="static/parkour/index.html" target="_blank" rel="noopener">Open full parkour gallery</a></p>
+    </div></div>
+    <iframe src="static/parkour/index.html" title="GPC Parkour: tracking, unconditional generation, and downstream tasks" loading="lazy" allow="autoplay; fullscreen" style="display:block;width:100%;height:85vh;min-height:620px;max-height:1100px;border:0;border-radius:12px;background:#0c111a;"></iframe>
+    <noscript><p><a href="static/parkour/index.html">Browse the parkour videos</a></p></noscript>
   </div>
 </section>
 <!-- End HSI Task -->
