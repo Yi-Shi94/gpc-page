@@ -40,7 +40,7 @@
   },
   {
     "id": "mars_gravity",
-    "title": "Mars gravity · 3.71 m/s²",
+    "title": "Mars gravity \u00b7 3.71 m/s\u00b2",
     "category": "Downstream demos",
     "note": "Frozen downstream target-reaching policy.",
     "policy": "Target-reaching",
@@ -53,7 +53,7 @@
   },
   {
     "id": "moon_gravity",
-    "title": "Moon gravity · 1.62 m/s²",
+    "title": "Moon gravity \u00b7 1.62 m/s\u00b2",
     "category": "Downstream demos",
     "note": "Frozen downstream target-reaching policy.",
     "policy": "Target-reaching",
@@ -66,7 +66,7 @@
   },
   {
     "id": "low_friction",
-    "title": "Low friction · 0.1",
+    "title": "Low friction \u00b7 0.1",
     "category": "Downstream demos",
     "note": "Normal gravity; all motors active.",
     "policy": "Target-reaching",
@@ -79,7 +79,7 @@
   },
   {
     "id": "very_low_friction",
-    "title": "Very low friction · 0.03",
+    "title": "Very low friction \u00b7 0.03",
     "category": "Downstream demos",
     "note": "Normal gravity; all motors active.",
     "policy": "Target-reaching",
@@ -105,7 +105,7 @@
   },
   {
     "id": "motion-13-comparison",
-    "title": "Crane Step 001 · Ref / Sim",
+    "title": "Crane Step 001 \u00b7 Ref / Sim",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -118,7 +118,7 @@
   },
   {
     "id": "motion-13-reference",
-    "title": "Crane Step 001 · Reference",
+    "title": "Crane Step 001 \u00b7 Reference",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -131,7 +131,7 @@
   },
   {
     "id": "motion-13-actual",
-    "title": "Crane Step 001 · Simulation",
+    "title": "Crane Step 001 \u00b7 Simulation",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -144,7 +144,7 @@
   },
   {
     "id": "motion-16-comparison",
-    "title": "Dash Vault 001 · Ref / Sim",
+    "title": "Dash Vault 001 \u00b7 Ref / Sim",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -157,7 +157,7 @@
   },
   {
     "id": "motion-16-reference",
-    "title": "Dash Vault 001 · Reference",
+    "title": "Dash Vault 001 \u00b7 Reference",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -170,7 +170,7 @@
   },
   {
     "id": "motion-16-actual",
-    "title": "Dash Vault 001 · Simulation",
+    "title": "Dash Vault 001 \u00b7 Simulation",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -183,7 +183,7 @@
   },
   {
     "id": "motion-21-comparison",
-    "title": "Dive Kong 001 · Ref / Sim",
+    "title": "Dive Kong 001 \u00b7 Ref / Sim",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -196,7 +196,7 @@
   },
   {
     "id": "motion-21-reference",
-    "title": "Dive Kong 001 · Reference",
+    "title": "Dive Kong 001 \u00b7 Reference",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -209,7 +209,7 @@
   },
   {
     "id": "motion-21-actual",
-    "title": "Dive Kong 001 · Simulation",
+    "title": "Dive Kong 001 \u00b7 Simulation",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -222,7 +222,7 @@
   },
   {
     "id": "motion-25-comparison",
-    "title": "Double Kong 001 · Ref / Sim",
+    "title": "Double Kong 001 \u00b7 Ref / Sim",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -235,7 +235,7 @@
   },
   {
     "id": "motion-25-reference",
-    "title": "Double Kong 001 · Reference",
+    "title": "Double Kong 001 \u00b7 Reference",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -248,7 +248,7 @@
   },
   {
     "id": "motion-25-actual",
-    "title": "Double Kong 001 · Simulation",
+    "title": "Double Kong 001 \u00b7 Simulation",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -261,7 +261,7 @@
   },
   {
     "id": "motion-28-comparison",
-    "title": "Horizonal WallRun 001 · Ref / Sim",
+    "title": "Horizonal WallRun 001 \u00b7 Ref / Sim",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -274,7 +274,7 @@
   },
   {
     "id": "motion-28-reference",
-    "title": "Horizonal WallRun 001 · Reference",
+    "title": "Horizonal WallRun 001 \u00b7 Reference",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -287,7 +287,7 @@
   },
   {
     "id": "motion-28-actual",
-    "title": "Horizonal WallRun 001 · Simulation",
+    "title": "Horizonal WallRun 001 \u00b7 Simulation",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -300,7 +300,7 @@
   },
   {
     "id": "motion-37-comparison",
-    "title": "Kong Vault 002 · Ref / Sim",
+    "title": "Kong Vault 002 \u00b7 Ref / Sim",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -313,7 +313,7 @@
   },
   {
     "id": "motion-37-reference",
-    "title": "Kong Vault 002 · Reference",
+    "title": "Kong Vault 002 \u00b7 Reference",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -326,7 +326,7 @@
   },
   {
     "id": "motion-37-actual",
-    "title": "Kong Vault 002 · Simulation",
+    "title": "Kong Vault 002 \u00b7 Simulation",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -339,7 +339,7 @@
   },
   {
     "id": "motion-40-comparison",
-    "title": "Precise Jumps 002 · Ref / Sim",
+    "title": "Precise Jumps 002 \u00b7 Ref / Sim",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -352,7 +352,7 @@
   },
   {
     "id": "motion-40-reference",
-    "title": "Precise Jumps 002 · Reference",
+    "title": "Precise Jumps 002 \u00b7 Reference",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -365,7 +365,7 @@
   },
   {
     "id": "motion-40-actual",
-    "title": "Precise Jumps 002 · Simulation",
+    "title": "Precise Jumps 002 \u00b7 Simulation",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -378,7 +378,7 @@
   },
   {
     "id": "motion-47-comparison",
-    "title": "Reverse Vault 001 · Ref / Sim",
+    "title": "Reverse Vault 001 \u00b7 Ref / Sim",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -391,7 +391,7 @@
   },
   {
     "id": "motion-47-reference",
-    "title": "Reverse Vault 001 · Reference",
+    "title": "Reverse Vault 001 \u00b7 Reference",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -404,7 +404,7 @@
   },
   {
     "id": "motion-47-actual",
-    "title": "Reverse Vault 001 · Simulation",
+    "title": "Reverse Vault 001 \u00b7 Simulation",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -417,7 +417,7 @@
   },
   {
     "id": "motion-55-comparison",
-    "title": "Running On Higher Platforms 002 · Ref / Sim",
+    "title": "Running On Higher Platforms 002 \u00b7 Ref / Sim",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -430,7 +430,7 @@
   },
   {
     "id": "motion-55-reference",
-    "title": "Running On Higher Platforms 002 · Reference",
+    "title": "Running On Higher Platforms 002 \u00b7 Reference",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -443,7 +443,7 @@
   },
   {
     "id": "motion-55-actual",
-    "title": "Running On Higher Platforms 002 · Simulation",
+    "title": "Running On Higher Platforms 002 \u00b7 Simulation",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -456,7 +456,7 @@
   },
   {
     "id": "motion-56-comparison",
-    "title": "Running On Higher Platforms 003 · Ref / Sim",
+    "title": "Running On Higher Platforms 003 \u00b7 Ref / Sim",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -469,7 +469,7 @@
   },
   {
     "id": "motion-56-reference",
-    "title": "Running On Higher Platforms 003 · Reference",
+    "title": "Running On Higher Platforms 003 \u00b7 Reference",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -482,7 +482,7 @@
   },
   {
     "id": "motion-56-actual",
-    "title": "Running On Higher Platforms 003 · Simulation",
+    "title": "Running On Higher Platforms 003 \u00b7 Simulation",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -495,7 +495,7 @@
   },
   {
     "id": "motion-61-comparison",
-    "title": "Running Up And Down Stairs 001 · Ref / Sim",
+    "title": "Running Up And Down Stairs 001 \u00b7 Ref / Sim",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -508,7 +508,7 @@
   },
   {
     "id": "motion-61-reference",
-    "title": "Running Up And Down Stairs 001 · Reference",
+    "title": "Running Up And Down Stairs 001 \u00b7 Reference",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -521,7 +521,7 @@
   },
   {
     "id": "motion-61-actual",
-    "title": "Running Up And Down Stairs 001 · Simulation",
+    "title": "Running Up And Down Stairs 001 \u00b7 Simulation",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -534,7 +534,7 @@
   },
   {
     "id": "motion-65-comparison",
-    "title": "Shoulder Vault 001 · Ref / Sim",
+    "title": "Shoulder Vault 001 \u00b7 Ref / Sim",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -547,7 +547,7 @@
   },
   {
     "id": "motion-65-reference",
-    "title": "Shoulder Vault 001 · Reference",
+    "title": "Shoulder Vault 001 \u00b7 Reference",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -560,7 +560,7 @@
   },
   {
     "id": "motion-65-actual",
-    "title": "Shoulder Vault 001 · Simulation",
+    "title": "Shoulder Vault 001 \u00b7 Simulation",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -573,7 +573,7 @@
   },
   {
     "id": "motion-69-comparison",
-    "title": "Shoulder Vault 002 · Ref / Sim",
+    "title": "Shoulder Vault 002 \u00b7 Ref / Sim",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -586,7 +586,7 @@
   },
   {
     "id": "motion-69-reference",
-    "title": "Shoulder Vault 002 · Reference",
+    "title": "Shoulder Vault 002 \u00b7 Reference",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -599,7 +599,7 @@
   },
   {
     "id": "motion-69-actual",
-    "title": "Shoulder Vault 002 · Simulation",
+    "title": "Shoulder Vault 002 \u00b7 Simulation",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -612,7 +612,7 @@
   },
   {
     "id": "motion-74-comparison",
-    "title": "Speed Vault 001 · Ref / Sim",
+    "title": "Speed Vault 001 \u00b7 Ref / Sim",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -625,7 +625,7 @@
   },
   {
     "id": "motion-74-reference",
-    "title": "Speed Vault 001 · Reference",
+    "title": "Speed Vault 001 \u00b7 Reference",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -638,7 +638,7 @@
   },
   {
     "id": "motion-74-actual",
-    "title": "Speed Vault 001 · Simulation",
+    "title": "Speed Vault 001 \u00b7 Simulation",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -651,7 +651,7 @@
   },
   {
     "id": "motion-79-comparison",
-    "title": "Tic Tac 001 · Ref / Sim",
+    "title": "Tic Tac 001 \u00b7 Ref / Sim",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -664,7 +664,7 @@
   },
   {
     "id": "motion-79-reference",
-    "title": "Tic Tac 001 · Reference",
+    "title": "Tic Tac 001 \u00b7 Reference",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -677,7 +677,7 @@
   },
   {
     "id": "motion-79-actual",
-    "title": "Tic Tac 001 · Simulation",
+    "title": "Tic Tac 001 \u00b7 Simulation",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -690,7 +690,7 @@
   },
   {
     "id": "motion-80-comparison",
-    "title": "flip 090 001 · Ref / Sim",
+    "title": "flip 090 001 \u00b7 Ref / Sim",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -703,7 +703,7 @@
   },
   {
     "id": "motion-80-reference",
-    "title": "flip 090 001 · Reference",
+    "title": "flip 090 001 \u00b7 Reference",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -716,7 +716,7 @@
   },
   {
     "id": "motion-80-actual",
-    "title": "flip 090 001 · Simulation",
+    "title": "flip 090 001 \u00b7 Simulation",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -729,7 +729,7 @@
   },
   {
     "id": "motion-83-comparison",
-    "title": "jump over obstacle 0 75m R 001 · Ref / Sim",
+    "title": "jump over obstacle 0 75m R 001 \u00b7 Ref / Sim",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -742,7 +742,7 @@
   },
   {
     "id": "motion-83-reference",
-    "title": "jump over obstacle 0 75m R 001 · Reference",
+    "title": "jump over obstacle 0 75m R 001 \u00b7 Reference",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -755,7 +755,7 @@
   },
   {
     "id": "motion-83-actual",
-    "title": "jump over obstacle 0 75m R 001 · Simulation",
+    "title": "jump over obstacle 0 75m R 001 \u00b7 Simulation",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -768,7 +768,7 @@
   },
   {
     "id": "motion-85-comparison",
-    "title": "jump over obstacle 1 5m R 002 · Ref / Sim",
+    "title": "jump over obstacle 1 5m R 002 \u00b7 Ref / Sim",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -781,7 +781,7 @@
   },
   {
     "id": "motion-85-reference",
-    "title": "jump over obstacle 1 5m R 002 · Reference",
+    "title": "jump over obstacle 1 5m R 002 \u00b7 Reference",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -794,7 +794,7 @@
   },
   {
     "id": "motion-85-actual",
-    "title": "jump over obstacle 1 5m R 002 · Simulation",
+    "title": "jump over obstacle 1 5m R 002 \u00b7 Simulation",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -807,7 +807,7 @@
   },
   {
     "id": "motion-88-comparison",
-    "title": "jump over obstacle 1m L 001 · Ref / Sim",
+    "title": "jump over obstacle 1m L 001 \u00b7 Ref / Sim",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -820,7 +820,7 @@
   },
   {
     "id": "motion-88-reference",
-    "title": "jump over obstacle 1m L 001 · Reference",
+    "title": "jump over obstacle 1m L 001 \u00b7 Reference",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -833,7 +833,7 @@
   },
   {
     "id": "motion-88-actual",
-    "title": "jump over obstacle 1m L 001 · Simulation",
+    "title": "jump over obstacle 1m L 001 \u00b7 Simulation",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -846,7 +846,7 @@
   },
   {
     "id": "motion-91-comparison",
-    "title": "monkey jump 001 · Ref / Sim",
+    "title": "monkey jump 001 \u00b7 Ref / Sim",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -859,7 +859,7 @@
   },
   {
     "id": "motion-91-reference",
-    "title": "monkey jump 001 · Reference",
+    "title": "monkey jump 001 \u00b7 Reference",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -872,7 +872,7 @@
   },
   {
     "id": "motion-91-actual",
-    "title": "monkey jump 001 · Simulation",
+    "title": "monkey jump 001 \u00b7 Simulation",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -885,7 +885,7 @@
   },
   {
     "id": "motion-93-comparison",
-    "title": "vault over R 001 · Ref / Sim",
+    "title": "vault over R 001 \u00b7 Ref / Sim",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -898,7 +898,7 @@
   },
   {
     "id": "motion-93-reference",
-    "title": "vault over R 001 · Reference",
+    "title": "vault over R 001 \u00b7 Reference",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -911,7 +911,7 @@
   },
   {
     "id": "motion-93-actual",
-    "title": "vault over R 001 · Simulation",
+    "title": "vault over R 001 \u00b7 Simulation",
     "category": "Tracking clips",
     "note": "Green reference and blue simulation use matched cameras.",
     "policy": "Tracking",
@@ -924,10 +924,10 @@
   },
   {
     "id": "flat-set_01-rollout_01",
-    "title": "Set 01 · Rollout 01",
+    "title": "Set 01 \u00b7 Rollout 01",
     "category": "Flat-ground archive",
     "note": "These use the target-reaching policy, NOT the unconditional prior.",
-    "policy": "Target-reaching · archive",
+    "policy": "Target-reaching \u00b7 archive",
     "duration": 10,
     "width": 1280,
     "height": 720,
@@ -937,10 +937,10 @@
   },
   {
     "id": "flat-set_01-rollout_02",
-    "title": "Set 01 · Rollout 02",
+    "title": "Set 01 \u00b7 Rollout 02",
     "category": "Flat-ground archive",
     "note": "These use the target-reaching policy, NOT the unconditional prior.",
-    "policy": "Target-reaching · archive",
+    "policy": "Target-reaching \u00b7 archive",
     "duration": 10,
     "width": 1280,
     "height": 720,
@@ -950,10 +950,10 @@
   },
   {
     "id": "flat-set_01-rollout_03",
-    "title": "Set 01 · Rollout 03",
+    "title": "Set 01 \u00b7 Rollout 03",
     "category": "Flat-ground archive",
     "note": "These use the target-reaching policy, NOT the unconditional prior.",
-    "policy": "Target-reaching · archive",
+    "policy": "Target-reaching \u00b7 archive",
     "duration": 10,
     "width": 1280,
     "height": 720,
@@ -963,10 +963,10 @@
   },
   {
     "id": "flat-set_01-rollout_04",
-    "title": "Set 01 · Rollout 04",
+    "title": "Set 01 \u00b7 Rollout 04",
     "category": "Flat-ground archive",
     "note": "These use the target-reaching policy, NOT the unconditional prior.",
-    "policy": "Target-reaching · archive",
+    "policy": "Target-reaching \u00b7 archive",
     "duration": 10,
     "width": 1280,
     "height": 720,
@@ -976,10 +976,10 @@
   },
   {
     "id": "flat-set_02-rollout_01",
-    "title": "Set 02 · Rollout 01",
+    "title": "Set 02 \u00b7 Rollout 01",
     "category": "Flat-ground archive",
     "note": "These use the target-reaching policy, NOT the unconditional prior.",
-    "policy": "Target-reaching · archive",
+    "policy": "Target-reaching \u00b7 archive",
     "duration": 10,
     "width": 1280,
     "height": 720,
@@ -989,10 +989,10 @@
   },
   {
     "id": "flat-set_02-rollout_02",
-    "title": "Set 02 · Rollout 02",
+    "title": "Set 02 \u00b7 Rollout 02",
     "category": "Flat-ground archive",
     "note": "These use the target-reaching policy, NOT the unconditional prior.",
-    "policy": "Target-reaching · archive",
+    "policy": "Target-reaching \u00b7 archive",
     "duration": 10,
     "width": 1280,
     "height": 720,
@@ -1118,7 +1118,7 @@
   },
   {
     "id": "uncond-1-1",
-    "title": "Kick / combat start · Rollout 1",
+    "title": "Kick / combat start \u00b7 Rollout 1",
     "category": "Unconditional generation",
     "policy": "Unconditional prior",
     "note": "Selected for dynamic, varied behavior from a larger candidate pool. Identical initial state within each set; independent stochastic sampling; closer individual follow camera.",
@@ -1135,7 +1135,7 @@
   },
   {
     "id": "uncond-1-2",
-    "title": "Kick / combat start · Rollout 2",
+    "title": "Kick / combat start \u00b7 Rollout 2",
     "category": "Unconditional generation",
     "policy": "Unconditional prior",
     "note": "Selected for dynamic, varied behavior from a larger candidate pool. Identical initial state within each set; independent stochastic sampling; closer individual follow camera.",
@@ -1152,7 +1152,7 @@
   },
   {
     "id": "uncond-1-3",
-    "title": "Kick / combat start · Rollout 3",
+    "title": "Kick / combat start \u00b7 Rollout 3",
     "category": "Unconditional generation",
     "policy": "Unconditional prior",
     "note": "Selected for dynamic, varied behavior from a larger candidate pool. Identical initial state within each set; independent stochastic sampling; closer individual follow camera.",
@@ -1169,7 +1169,7 @@
   },
   {
     "id": "uncond-1-4",
-    "title": "Kick / combat start · Rollout 4",
+    "title": "Kick / combat start \u00b7 Rollout 4",
     "category": "Unconditional generation",
     "policy": "Unconditional prior",
     "note": "Selected for dynamic, varied behavior from a larger candidate pool. Identical initial state within each set; independent stochastic sampling; closer individual follow camera.",
@@ -1186,7 +1186,7 @@
   },
   {
     "id": "uncond-2-1",
-    "title": "Jump preparation · Rollout 1",
+    "title": "Jump preparation \u00b7 Rollout 1",
     "category": "Unconditional generation",
     "policy": "Unconditional prior",
     "note": "Selected for dynamic, varied behavior from a larger candidate pool. Identical initial state within each set; independent stochastic sampling; closer individual follow camera.",
@@ -1203,7 +1203,7 @@
   },
   {
     "id": "uncond-2-2",
-    "title": "Jump preparation · Rollout 2",
+    "title": "Jump preparation \u00b7 Rollout 2",
     "category": "Unconditional generation",
     "policy": "Unconditional prior",
     "note": "Selected for dynamic, varied behavior from a larger candidate pool. Identical initial state within each set; independent stochastic sampling; closer individual follow camera.",
@@ -1220,7 +1220,7 @@
   },
   {
     "id": "uncond-2-3",
-    "title": "Jump preparation · Rollout 3",
+    "title": "Jump preparation \u00b7 Rollout 3",
     "category": "Unconditional generation",
     "policy": "Unconditional prior",
     "note": "Selected for dynamic, varied behavior from a larger candidate pool. Identical initial state within each set; independent stochastic sampling; closer individual follow camera.",
@@ -1237,7 +1237,7 @@
   },
   {
     "id": "uncond-2-4",
-    "title": "Jump preparation · Rollout 4",
+    "title": "Jump preparation \u00b7 Rollout 4",
     "category": "Unconditional generation",
     "policy": "Unconditional prior",
     "note": "Selected for dynamic, varied behavior from a larger candidate pool. Identical initial state within each set; independent stochastic sampling; closer individual follow camera.",
@@ -1254,7 +1254,7 @@
   },
   {
     "id": "uncond-3-1",
-    "title": "Ground recovery · Rollout 1",
+    "title": "Ground recovery \u00b7 Rollout 1",
     "category": "Unconditional generation",
     "policy": "Unconditional prior",
     "note": "Selected for dynamic, varied behavior from a larger candidate pool. Identical initial state within each set; independent stochastic sampling; closer individual follow camera.",
@@ -1264,14 +1264,14 @@
     "duration": 10,
     "width": 1280,
     "height": 720,
-    "url": "media/uncond-dynamic-v2-3-1/video.mp4",
-    "poster": "media/uncond-dynamic-v2-3-1/poster.jpg",
+    "url": "media/uncond-recovery-v3/video.mp4",
+    "poster": "media/uncond-recovery-v3/poster.jpg",
     "hls": false,
     "selection_score": 5.0739687078180875
   },
   {
     "id": "uncond-3-2",
-    "title": "Ground recovery · Rollout 2",
+    "title": "Ground recovery \u00b7 Rollout 2",
     "category": "Unconditional generation",
     "policy": "Unconditional prior",
     "note": "Selected for dynamic, varied behavior from a larger candidate pool. Identical initial state within each set; independent stochastic sampling; closer individual follow camera.",
@@ -1288,7 +1288,7 @@
   },
   {
     "id": "uncond-3-3",
-    "title": "Ground recovery · Rollout 3",
+    "title": "Ground recovery \u00b7 Rollout 3",
     "category": "Unconditional generation",
     "policy": "Unconditional prior",
     "note": "Selected for dynamic, varied behavior from a larger candidate pool. Identical initial state within each set; independent stochastic sampling; closer individual follow camera.",
@@ -1305,7 +1305,7 @@
   },
   {
     "id": "uncond-3-4",
-    "title": "Ground recovery · Rollout 4",
+    "title": "Ground recovery \u00b7 Rollout 4",
     "category": "Unconditional generation",
     "policy": "Unconditional prior",
     "note": "Selected for dynamic, varied behavior from a larger candidate pool. Identical initial state within each set; independent stochastic sampling; closer individual follow camera.",
@@ -1322,7 +1322,7 @@
   },
   {
     "id": "uncond-4-1",
-    "title": "Dance / turn start · Rollout 1",
+    "title": "Dance / turn start \u00b7 Rollout 1",
     "category": "Unconditional generation",
     "policy": "Unconditional prior",
     "note": "Selected for dynamic, varied behavior from a larger candidate pool. Identical initial state within each set; independent stochastic sampling; closer individual follow camera.",
@@ -1339,7 +1339,7 @@
   },
   {
     "id": "uncond-4-2",
-    "title": "Dance / turn start · Rollout 2",
+    "title": "Dance / turn start \u00b7 Rollout 2",
     "category": "Unconditional generation",
     "policy": "Unconditional prior",
     "note": "Selected for dynamic, varied behavior from a larger candidate pool. Identical initial state within each set; independent stochastic sampling; closer individual follow camera.",
@@ -1356,7 +1356,7 @@
   },
   {
     "id": "uncond-4-3",
-    "title": "Dance / turn start · Rollout 3",
+    "title": "Dance / turn start \u00b7 Rollout 3",
     "category": "Unconditional generation",
     "policy": "Unconditional prior",
     "note": "Selected for dynamic, varied behavior from a larger candidate pool. Identical initial state within each set; independent stochastic sampling; closer individual follow camera.",
@@ -1373,7 +1373,7 @@
   },
   {
     "id": "uncond-4-4",
-    "title": "Dance / turn start · Rollout 4",
+    "title": "Dance / turn start \u00b7 Rollout 4",
     "category": "Unconditional generation",
     "policy": "Unconditional prior",
     "note": "Selected for dynamic, varied behavior from a larger candidate pool. Identical initial state within each set; independent stochastic sampling; closer individual follow camera.",
@@ -1387,5 +1387,66 @@
     "poster": "media/uncond-dynamic-v2-4-4/poster.jpg",
     "hls": false,
     "selection_score": 3.6167016484970103
+  },
+  {
+    "id": "uncond-5-1",
+    "title": "Parkour roll start \u00b7 Rollout 1",
+    "category": "Unconditional generation",
+    "policy": "Unconditional prior",
+    "note": "No target conditioning; identical initial state within this set.",
+    "set": 5,
+    "rollout": 1,
+    "start_label": "Parkour roll start",
+    "duration": 10,
+    "url": "media/uncond-parkour-v3-1/video.mp4",
+    "poster": "media/uncond-parkour-v3-1/poster.jpg"
+  },
+  {
+    "id": "uncond-5-2",
+    "title": "Parkour roll start \u00b7 Rollout 2",
+    "category": "Unconditional generation",
+    "policy": "Unconditional prior",
+    "note": "No target conditioning; identical initial state within this set.",
+    "set": 5,
+    "rollout": 2,
+    "start_label": "Parkour roll start",
+    "duration": 10,
+    "url": "media/uncond-parkour-v3-2/video.mp4",
+    "poster": "media/uncond-parkour-v3-2/poster.jpg"
+  },
+  {
+    "id": "uncond-5-3",
+    "title": "Parkour roll start \u00b7 Rollout 3",
+    "category": "Unconditional generation",
+    "policy": "Unconditional prior",
+    "note": "No target conditioning; identical initial state within this set.",
+    "set": 5,
+    "rollout": 3,
+    "start_label": "Parkour roll start",
+    "duration": 10,
+    "url": "media/uncond-parkour-v3-3/video.mp4",
+    "poster": "media/uncond-parkour-v3-3/poster.jpg"
+  },
+  {
+    "id": "uncond-5-4",
+    "title": "Parkour roll start \u00b7 Rollout 4",
+    "category": "Unconditional generation",
+    "policy": "Unconditional prior",
+    "note": "No target conditioning; identical initial state within this set.",
+    "set": 5,
+    "rollout": 4,
+    "start_label": "Parkour roll start",
+    "duration": 10,
+    "url": "media/uncond-parkour-v3-4/video.mp4",
+    "poster": "media/uncond-parkour-v3-4/poster.jpg"
+  },
+  {
+    "id": "tracking-dancing-v3",
+    "title": "Dancing",
+    "category": "Tracking clips",
+    "policy": "FSQ tracking",
+    "duration": 6.0,
+    "url": "media/tracking-dance-v3/video.mp4",
+    "poster": "media/tracking-dance-v3/poster.jpg"
   }
 ]
