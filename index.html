@@ -670,7 +670,7 @@
     <div class="columns is-centered has-text-centered"><div class="column is-10">
       <h2 class="title is-3">Parkour: Human–Scene Interaction</h2>
       <div class="content has-text-justified">
-        <p>GPC learns a motion prior that supports terrain-aware tracking and unconditional motion generation. All emergent human-like behavior comes from this prior; for downstream parkour tasks, <strong>CoLA selects and composes its skills</strong> to control the character.</p>
+        <p>We use motions from <strong>AMASS</strong>, <strong>LAFAN</strong>, and a <strong>parkour dataset</strong> to learn a motion prior that supports terrain-aware tracking and unconditional motion generation. All emergent human-like behavior comes from this prior; for downstream parkour tasks, <strong>CoLA selects and composes its skills</strong> to control the character.</p>
         <p>We evaluate the downstream controller <strong>zero-shot under changes in gravity, friction, and actuation</strong>, without physics domain randomization during training. Training terrain is swapped and randomly regenerated every few training steps, varying box heights and the distances between neighboring boxes.</p>
       </div>
       <video data-parkour-video controls muted loop playsinline preload="none" style="width:100%;display:block;border-radius:8px"><source src="static/videos/hsi/parkour_web.mp4?v=2" type="video/mp4"></video>
