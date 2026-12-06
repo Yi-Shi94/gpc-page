@@ -1002,7 +1002,7 @@
   },
   {
     "id": "lafan-running",
-    "title": "LAFAN · Running",
+    "title": "Running",
     "category": "Tracking clips",
     "policy": "FSQ tracking",
     "note": "Short flat-ground LAFAN reference / simulation comparison; tracking verified before rendering.",
@@ -1031,7 +1031,7 @@
   },
   {
     "id": "lafan-jumping",
-    "title": "LAFAN · Jumping",
+    "title": "Jumping",
     "category": "Tracking clips",
     "policy": "FSQ tracking",
     "note": "Short flat-ground LAFAN reference / simulation comparison; tracking verified before rendering.",
@@ -1060,7 +1060,7 @@
   },
   {
     "id": "lafan-get-up-1",
-    "title": "LAFAN · Get up 1",
+    "title": "Get up 1",
     "category": "Tracking clips",
     "policy": "FSQ tracking",
     "note": "Short flat-ground LAFAN reference / simulation comparison; tracking verified before rendering.",
@@ -1089,7 +1089,7 @@
   },
   {
     "id": "lafan-get-up-2",
-    "title": "LAFAN · Get up 2",
+    "title": "Get up 2",
     "category": "Tracking clips",
     "policy": "FSQ tracking",
     "note": "Short flat-ground LAFAN reference / simulation comparison; tracking verified before rendering.",
