@@ -1291,17 +1291,17 @@
     "title": "Ground recovery \u00b7 Rollout 3",
     "category": "Unconditional generation",
     "policy": "Unconditional prior",
-    "note": "Selected for dynamic, varied behavior from a larger candidate pool. Identical initial state within each set; independent stochastic sampling; closer individual follow camera.",
+    "note": "Fresh unconditional ground recovery from the same saved starting state, screened for smooth get-up motion and a stable upright finish; fixed-height camera, frozen prior, no target conditioning.",
     "set": 3,
     "rollout": 3,
     "start_label": "Ground recovery",
     "duration": 10,
     "width": 1280,
     "height": 720,
-    "url": "media/uncond-dynamic-v2-3-3/video.mp4",
-    "poster": "media/uncond-dynamic-v2-3-3/poster.jpg",
+    "url": "media/uncond-recovery3-v6/video.mp4",
+    "poster": "media/uncond-recovery3-v6/poster.jpg",
     "hls": false,
-    "selection_score": 4.46632226588998
+    "selection_score": 3.7185256887520763
   },
   {
     "id": "uncond-3-4",
