@@ -1189,17 +1189,17 @@
     "title": "Jump preparation \u00b7 Rollout 1",
     "category": "Unconditional generation",
     "policy": "Unconditional prior",
-    "note": "Selected for dynamic, varied behavior from a larger candidate pool. Identical initial state within each set; independent stochastic sampling; closer individual follow camera.",
+    "note": "Fresh unconditional sample from the same saved jump-preparation state, with complete takeoff, airborne phase, stable landing, and follow-through; frozen prior, no target conditioning.",
     "set": 2,
     "rollout": 1,
     "start_label": "Jump preparation",
     "duration": 10,
     "width": 1280,
     "height": 720,
-    "url": "media/uncond-dynamic-v2-2-1/video.mp4",
-    "poster": "media/uncond-dynamic-v2-2-1/poster.jpg",
+    "url": "media/uncond-jump-v5/video.mp4",
+    "poster": "media/uncond-jump-v5/poster.jpg",
     "hls": false,
-    "selection_score": 4.809803361991794
+    "selection_score": 3.214320292939768
   },
   {
     "id": "uncond-2-2",
