@@ -89,14 +89,12 @@
   <link rel="stylesheet" href="static/css/index.css">
   
   <!-- Non-critical CSS - Load asynchronously -->
-  <link rel="preload" href="static/css/bulma-carousel.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
   <link rel="preload" href="static/css/bulma-slider.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
   <link rel="preload" href="static/css/fontawesome.all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
   <link rel="preload" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
   
   <!-- Fallback for browsers that don't support preload -->
   <noscript>
-    <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
     <link rel="stylesheet" href="static/css/bulma-slider.min.css">
     <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
@@ -118,7 +116,6 @@
   <script defer src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
   <script defer src="https://documentcloud.adobe.com/view-sdk/main.js"></script>
   <script defer src="static/js/fontawesome.all.min.js"></script>
-  <script defer src="static/js/bulma-carousel.min.js"></script>
   <script defer src="static/js/bulma-slider.min.js"></script>
   <script defer src="static/js/index.js"></script>
   
@@ -538,18 +535,18 @@
           </p>
         </div>
 
-        <h3 class="title is-4 mobile-hide" style="margin-top: 2rem;">Results Reproduced by the FSQ Tracking Controller</h3>
-        <div id="skill-carousel" class="carousel results-carousel mobile-hide" style="margin-top: 0.5rem;">
-          <div class="item"><video muted playsinline style="width:100%; display:block;" controls data-parkour-video preload="none"><source src="static/videos/skill_quant/_web/acrobat.mp4" type="video/mp4"></video></div>
-          <div class="item"><video muted playsinline style="width:100%; display:block;" controls data-parkour-video preload="none"><source src="static/videos/skill_quant/_web/cartwheel.mp4" type="video/mp4"></video></div>
-          <div class="item"><video muted playsinline style="width:100%; display:block;" controls data-parkour-video preload="none"><source src="static/videos/skill_quant/_web/flip1.mp4" type="video/mp4"></video></div>
-          <div class="item"><video muted playsinline style="width:100%; display:block;" controls data-parkour-video preload="none"><source src="static/videos/skill_quant/_web/flip2.mp4" type="video/mp4"></video></div>
+        <h3 class="title is-4" style="margin-top: 2rem;">Results Reproduced by the FSQ Tracking Controller</h3>
+        <div id="skill-carousel" class="results-video-grid">
+          <figure class="result-video-card"><video aria-label="Acrobatics" muted playsinline style="width:100%; display:block;" controls data-parkour-video preload="none" loop><source src="static/videos/skill_quant/_web/acrobat.mp4" type="video/mp4"></video><figcaption>Acrobatics</figcaption></figure>
+          <figure class="result-video-card"><video aria-label="Cartwheel" muted playsinline style="width:100%; display:block;" controls data-parkour-video preload="none" loop><source src="static/videos/skill_quant/_web/cartwheel.mp4" type="video/mp4"></video><figcaption>Cartwheel</figcaption></figure>
+          <figure class="result-video-card"><video aria-label="Flip 1" muted playsinline style="width:100%; display:block;" controls data-parkour-video preload="none" loop><source src="static/videos/skill_quant/_web/flip1.mp4" type="video/mp4"></video><figcaption>Flip 1</figcaption></figure>
+          <figure class="result-video-card"><video aria-label="Flip 2" muted playsinline style="width:100%; display:block;" controls data-parkour-video preload="none" loop><source src="static/videos/skill_quant/_web/flip2.mp4" type="video/mp4"></video><figcaption>Flip 2</figcaption></figure>
         </div>
 
-        <h3 class="title is-4 mobile-hide" style="margin-top: 2rem;">Comparison with Other Methods</h3>
-        <div id="skill-compare-carousel" class="carousel results-carousel mobile-hide" style="margin-top: 0.5rem;">
-          <div class="item"><video muted playsinline style="width:100%; display:block;" controls data-parkour-video preload="none"><source src="static/videos/skill_quant/_web/comp.mp4" type="video/mp4"></video></div>
-          <div class="item"><video muted playsinline style="width:100%; display:block;" controls data-parkour-video preload="none"><source src="static/videos/skill_quant/_web/comp1.mp4" type="video/mp4"></video></div>
+        <h3 class="title is-4" style="margin-top: 2rem;">Comparison with Other Methods</h3>
+        <div id="skill-compare-carousel" class="results-video-grid">
+          <figure class="result-video-card"><video aria-label="Method comparison 1" muted playsinline style="width:100%; display:block;" controls data-parkour-video preload="none" loop><source src="static/videos/skill_quant/_web/comp.mp4" type="video/mp4"></video><figcaption>Method comparison 1</figcaption></figure>
+          <figure class="result-video-card"><video aria-label="Method comparison 2" muted playsinline style="width:100%; display:block;" controls data-parkour-video preload="none" loop><source src="static/videos/skill_quant/_web/comp1.mp4" type="video/mp4"></video><figcaption>Method comparison 2</figcaption></figure>
         </div>
       </div>
     </div>
@@ -582,20 +579,20 @@
           </p>
         </div>
 
-        <h3 class="title is-4 mobile-hide" style="margin-top: 2rem;">Unconditional Sampling</h3>
-        <div id="uncond-carousel" class="carousel results-carousel mobile-hide" style="margin-top: 0.5rem;">
-          <div class="item"><video muted playsinline style="width:100%; display:block;" controls data-parkour-video preload="none"><source src="static/videos/gen_controller/_web/amass_1.mp4" type="video/mp4"></video></div>
-          <div class="item"><video muted playsinline style="width:100%; display:block;" controls data-parkour-video preload="none"><source src="static/videos/gen_controller/_web/bones_1.mp4" type="video/mp4"></video></div>
+        <h3 class="title is-4" style="margin-top: 2rem;">Unconditional Sampling</h3>
+        <div id="uncond-carousel" class="results-video-grid">
+          <figure class="result-video-card"><video aria-label="AMASS motion samples" muted playsinline style="width:100%; display:block;" controls data-parkour-video preload="none" loop><source src="static/videos/gen_controller/_web/amass_1.mp4" type="video/mp4"></video><figcaption>AMASS motion samples</figcaption></figure>
+          <figure class="result-video-card"><video aria-label="Parkour motion samples" muted playsinline style="width:100%; display:block;" controls data-parkour-video preload="none" loop><source src="static/videos/gen_controller/_web/bones_1.mp4" type="video/mp4"></video><figcaption>Parkour motion samples</figcaption></figure>
         </div>
 
-        <h3 class="title is-4 mobile-hide" style="margin-top: 2rem;">Robustness and Recovery Behavior Under Perturbation</h3>
-        <div id="pert-carousel" class="carousel results-carousel mobile-hide" style="margin-top: 0.5rem;">
-          <div class="item"><video muted playsinline style="width:100%; display:block;" controls data-parkour-video preload="none"><source src="static/videos/gen_controller_pert/_web/amass_force_small.mp4" type="video/mp4"></video></div>
-          <div class="item"><video muted playsinline style="width:100%; display:block;" controls data-parkour-video preload="none"><source src="static/videos/gen_controller_pert/_web/amass_large.mp4" type="video/mp4"></video></div>
-          <div class="item"><video muted playsinline style="width:100%; display:block;" controls data-parkour-video preload="none"><source src="static/videos/gen_controller_pert/_web/amass_small1.mp4" type="video/mp4"></video></div>
-          <div class="item"><video muted playsinline style="width:100%; display:block;" controls data-parkour-video preload="none"><source src="static/videos/gen_controller_pert/_web/bones1.mp4" type="video/mp4"></video></div>
-          <div class="item"><video muted playsinline style="width:100%; display:block;" controls data-parkour-video preload="none"><source src="static/videos/gen_controller_pert/_web/bones2.mp4" type="video/mp4"></video></div>
-          <div class="item"><video muted playsinline style="width:100%; display:block;" controls data-parkour-video preload="none"><source src="static/videos/gen_controller_pert/_web/lafan.mp4" type="video/mp4"></video></div>
+        <h3 class="title is-4" style="margin-top: 2rem;">Robustness and Recovery Behavior Under Perturbation</h3>
+        <div id="pert-carousel" class="results-video-grid">
+          <figure class="result-video-card"><video aria-label="Small perturbations" muted playsinline style="width:100%; display:block;" controls data-parkour-video preload="none" loop><source src="static/videos/gen_controller_pert/_web/amass_force_small.mp4" type="video/mp4"></video><figcaption>Small perturbations</figcaption></figure>
+          <figure class="result-video-card"><video aria-label="Large perturbations" muted playsinline style="width:100%; display:block;" controls data-parkour-video preload="none" loop><source src="static/videos/gen_controller_pert/_web/amass_large.mp4" type="video/mp4"></video><figcaption>Large perturbations</figcaption></figure>
+          <figure class="result-video-card"><video aria-label="Perturbation recovery" muted playsinline style="width:100%; display:block;" controls data-parkour-video preload="none" loop><source src="static/videos/gen_controller_pert/_web/amass_small1.mp4" type="video/mp4"></video><figcaption>Perturbation recovery</figcaption></figure>
+          <figure class="result-video-card"><video aria-label="Parkour recovery 1" muted playsinline style="width:100%; display:block;" controls data-parkour-video preload="none" loop><source src="static/videos/gen_controller_pert/_web/bones1.mp4" type="video/mp4"></video><figcaption>Parkour recovery 1</figcaption></figure>
+          <figure class="result-video-card"><video aria-label="Parkour recovery 2" muted playsinline style="width:100%; display:block;" controls data-parkour-video preload="none" loop><source src="static/videos/gen_controller_pert/_web/bones2.mp4" type="video/mp4"></video><figcaption>Parkour recovery 2</figcaption></figure>
+          <figure class="result-video-card"><video aria-label="LAFAN recovery" muted playsinline style="width:100%; display:block;" controls data-parkour-video preload="none" loop><source src="static/videos/gen_controller_pert/_web/lafan.mp4" type="video/mp4"></video><figcaption>LAFAN recovery</figcaption></figure>
         </div>
       </div>
     </div>
@@ -635,28 +632,28 @@
             <li><strong>SFT+RLFT:</strong> When example motions are available and the user wants to leverage those specific skills, Supervised Fine-Tuning(SFT) can serve as an initial guide for stylization. This biases the model toward selecting task-appropriate, user-designated skills, preventing it from exploring from scratch or activating unwanted behaviors from its vast pretrained repertoire. The model can then be further refined through reinforcement learning fine-tuning (RLFT) to reliably compose and execute these skills for task completion. </li>
           </ol>
         </div>
-        <h3 class="title is-4 mobile-hide" style="margin-top: 2rem;">RLFT-Only Adaptation</h3>
-        <div id="rlft-carousel" class="carousel results-carousel mobile-hide" style="margin-top: 0.5rem;">
-          <div class="item"><video muted playsinline style="width:100%; display:block;" controls data-parkour-video preload="none"><source src="static/videos/peft/rlft/_web/steering.mp4" type="video/mp4"></video></div>
-          <div class="item"><video muted playsinline style="width:100%; display:block;" controls data-parkour-video preload="none"><source src="static/videos/peft/rlft/_web/target.mp4" type="video/mp4"></video></div>
-          <div class="item"><video muted playsinline style="width:100%; display:block;" controls data-parkour-video preload="none"><source src="static/videos/peft/rlft/_web/traj.mp4" type="video/mp4"></video></div>
-          <div class="item"><video muted playsinline style="width:100%; display:block;" controls data-parkour-video preload="none"><source src="static/videos/peft/rlft/_web/traj_force.mp4" type="video/mp4"></video></div>
-          <div class="item"><video muted playsinline style="width:100%; display:block;" controls data-parkour-video preload="none"><source src="static/videos/peft/rlft/_web/terrain_gap_2x2.mp4" type="video/mp4"></video></div>
-          <div class="item"><video muted playsinline style="width:100%; display:block;" controls data-parkour-video preload="none"><source src="static/videos/peft/rlft/_web/terrain_gap_2x2_interactive.mp4" type="video/mp4"></video></div>
-          <div class="item"><video muted playsinline style="width:100%; display:block;" controls data-parkour-video preload="none"><source src="static/videos/peft/rlft/_web/terrain_gap_random_interactive.mp4" type="video/mp4"></video></div>
-          <div class="item"><video muted playsinline style="width:100%; display:block;" controls data-parkour-video preload="none"><source src="static/videos/peft/rlft/_web/terrain_bar.mp4" type="video/mp4"></video></div>
+        <h3 class="title is-4" style="margin-top: 2rem;">RLFT-Only Adaptation</h3>
+        <div id="rlft-carousel" class="results-video-grid">
+          <figure class="result-video-card"><video aria-label="Steering" muted playsinline style="width:100%; display:block;" controls data-parkour-video preload="none" loop><source src="static/videos/peft/rlft/_web/steering.mp4" type="video/mp4"></video><figcaption>Steering</figcaption></figure>
+          <figure class="result-video-card"><video aria-label="Target reaching" muted playsinline style="width:100%; display:block;" controls data-parkour-video preload="none" loop><source src="static/videos/peft/rlft/_web/target.mp4" type="video/mp4"></video><figcaption>Target reaching</figcaption></figure>
+          <figure class="result-video-card"><video aria-label="Trajectory following" muted playsinline style="width:100%; display:block;" controls data-parkour-video preload="none" loop><source src="static/videos/peft/rlft/_web/traj.mp4" type="video/mp4"></video><figcaption>Trajectory following</figcaption></figure>
+          <figure class="result-video-card"><video aria-label="Trajectory following under perturbations" muted playsinline style="width:100%; display:block;" controls data-parkour-video preload="none" loop><source src="static/videos/peft/rlft/_web/traj_force.mp4" type="video/mp4"></video><figcaption>Trajectory following under perturbations</figcaption></figure>
+          <figure class="result-video-card"><video aria-label="Gap crossing" muted playsinline style="width:100%; display:block;" controls data-parkour-video preload="none" loop><source src="static/videos/peft/rlft/_web/terrain_gap_2x2.mp4" type="video/mp4"></video><figcaption>Gap crossing</figcaption></figure>
+          <figure class="result-video-card"><video aria-label="Interactive gap crossing" muted playsinline style="width:100%; display:block;" controls data-parkour-video preload="none" loop><source src="static/videos/peft/rlft/_web/terrain_gap_2x2_interactive.mp4" type="video/mp4"></video><figcaption>Interactive gap crossing</figcaption></figure>
+          <figure class="result-video-card"><video aria-label="Random gap layouts" muted playsinline style="width:100%; display:block;" controls data-parkour-video preload="none" loop><source src="static/videos/peft/rlft/_web/terrain_gap_random_interactive.mp4" type="video/mp4"></video><figcaption>Random gap layouts</figcaption></figure>
+          <figure class="result-video-card"><video aria-label="Overhead obstacles" muted playsinline style="width:100%; display:block;" controls data-parkour-video preload="none" loop><source src="static/videos/peft/rlft/_web/terrain_bar.mp4" type="video/mp4"></video><figcaption>Overhead obstacles</figcaption></figure>
         </div>
 
-        <h3 class="title is-4 mobile-hide" style="margin-top: 2rem;">SFT + RLFT Adaptation (Stylization)</h3>
-        <div id="sft-rlft-carousel" class="carousel results-carousel mobile-hide" style="margin-top: 0.5rem;">
-          <div class="item"><video muted playsinline style="width:100%; display:block;" controls data-parkour-video preload="none"><source src="static/videos/peft/sft%2Brlft/_web/task_target_sft_crouch.mp4" type="video/mp4"></video></div>
-          <div class="item"><video muted playsinline style="width:100%; display:block;" controls data-parkour-video preload="none"><source src="static/videos/peft/sft%2Brlft/_web/traj2.mp4" type="video/mp4"></video></div>
+        <h3 class="title is-4" style="margin-top: 2rem;">SFT + RLFT Adaptation (Stylization)</h3>
+        <div id="sft-rlft-carousel" class="results-video-grid">
+          <figure class="result-video-card"><video aria-label="Crouched target reaching" muted playsinline style="width:100%; display:block;" controls data-parkour-video preload="none" loop><source src="static/videos/peft/sft%2Brlft/_web/task_target_sft_crouch.mp4" type="video/mp4"></video><figcaption>Crouched target reaching</figcaption></figure>
+          <figure class="result-video-card"><video aria-label="Stylized trajectory following" muted playsinline style="width:100%; display:block;" controls data-parkour-video preload="none" loop><source src="static/videos/peft/sft%2Brlft/_web/traj2.mp4" type="video/mp4"></video><figcaption>Stylized trajectory following</figcaption></figure>
         </div>
 
-        <h3 class="title is-4 mobile-hide" style="margin-top: 2rem;">Perserved Robustness and Recovery Skills</h3>
-        <div id="rlft-force-carousel" class="carousel results-carousel mobile-hide" style="margin-top: 0.5rem;">
-          <div class="item"><video muted playsinline style="width:100%; display:block;" controls data-parkour-video preload="none"><source src="static/videos/peft/rlft_force/_web/traj_force.mp4" type="video/mp4"></video></div>
-          <div class="item"><video muted playsinline style="width:100%; display:block;" controls data-parkour-video preload="none"><source src="static/videos/peft/rlft_force/_web/traj_force.mp4" type="video/mp4"></video></div>
+        <h3 class="title is-4" style="margin-top: 2rem;">Perserved Robustness and Recovery Skills</h3>
+        <div id="rlft-force-carousel" class="results-video-grid">
+          <figure class="result-video-card"><video aria-label="Trajectory following under perturbations" muted playsinline style="width:100%; display:block;" controls data-parkour-video preload="none" loop><source src="static/videos/peft/rlft_force/_web/traj_force.mp4" type="video/mp4"></video><figcaption>Trajectory following under perturbations</figcaption></figure>
+          <figure class="result-video-card"><video aria-label="Trajectory following under perturbations" muted playsinline style="width:100%; display:block;" controls data-parkour-video preload="none" loop><source src="static/videos/peft/rlft_force/_web/traj_force.mp4" type="video/mp4"></video><figcaption>Trajectory following under perturbations</figcaption></figure>
         </div>
       </div>
     </div>

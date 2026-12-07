@@ -90,66 +90,7 @@ window.addEventListener('scroll', function() {
     }
 });
 
-// Video carousel autoplay when in view
-function setupVideoCarouselAutoplay() {
-    const carouselVideos = document.querySelectorAll('.results-carousel video');
-    
-    if (carouselVideos.length === 0) return;
-    
-    const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            const video = entry.target;
-            if (entry.isIntersecting) {
-                // Video is in view, play it
-                video.play().catch(e => {
-                    // Autoplay failed, probably due to browser policy
-                    console.log('Autoplay prevented:', e);
-                });
-            } else {
-                // Video is out of view, pause it
-                video.pause();
-            }
-        });
-    }, {
-        threshold: 0.5 // Trigger when 50% of the video is visible
-    });
-    
-    carouselVideos.forEach(video => {
-        observer.observe(video);
-    });
-}
-
+// Inline result videos use the shared viewport playback observer.
 $(document).ready(function() {
-    // Check for click events on the navbar burger icon
-
-    var options = {
-		slidesToScroll: 1,
-		slidesToShow: 1,
-		loop: true,
-		infinite: true,
-		autoplay: false,
-    }
-
-	// Initialize all div with carousel class
-    var carousels = bulmaCarousel.attach('.carousel', options);
-
-    bulmaSlider.attach();
-
-    // Setup video autoplay for carousel
-    setupVideoCarouselAutoplay();
-
-    // Advance each carousel when its current video finishes playing
-    if (carousels && carousels.length) {
-        carousels.forEach(function(carousel) {
-            var root = carousel.element || carousel.container || carousel.node;
-            if (!root) return;
-            root.querySelectorAll('video').forEach(function(v) {
-                v.addEventListener('ended', function() {
-                    // Restart from beginning next time this slide returns
-                    try { v.currentTime = 0; } catch (e) {}
-                    if (typeof carousel.next === 'function') carousel.next();
-                });
-            });
-        });
-    }
-})
+    if (typeof bulmaSlider !== 'undefined') bulmaSlider.attach();
+});
