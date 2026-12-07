@@ -203,6 +203,7 @@
   <link rel="stylesheet" href="static/css/parkour-inline.css">
   <script defer src="static/js/parkour-inline.js"></script>
   <link rel="stylesheet" href="static/css/contents.css">
+  <script defer src="static/js/contents.js"></script>
 </head>
 <body>
 
@@ -817,5 +818,22 @@
 
     <!-- End of Statcounter Code -->
 
-  </body>
+  
+<aside class="floating-contents" aria-label="Page navigation">
+  <button class="floating-contents-toggle" id="contents-toggle" type="button" aria-expanded="false" aria-controls="floating-contents-panel"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>Contents</button>
+  <nav class="floating-contents-panel" id="floating-contents-panel" aria-labelledby="floating-contents-title" hidden>
+    <h2 id="floating-contents-title">On this page</h2>
+    <a href="#BibTeX">BibTeX</a>
+    <a href="#overview">Overview</a>
+    <a href="#skill-quantization">Skill Quantization</a>
+    <a href="#generative-controller">Generative Controller</a>
+    <a href="#task-adaptation">Task Adaptation</a>
+    <a href="#parkour">Parkour</a>
+    <a href="#parkour-tracking" class="contents-subsection">Tracking</a>
+    <a href="#parkour-generation" class="contents-subsection">Unconditional generation</a>
+    <a href="#parkour-tasks" class="contents-subsection">Downstream tasks</a>
+    <a href="#acknowledgments">Acknowledgments</a>
+  </nav>
+</aside>
+</body>
   </html>
