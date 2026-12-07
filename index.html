@@ -202,6 +202,7 @@
   </script>
   <link rel="stylesheet" href="static/css/parkour-inline.css">
   <script defer src="static/js/parkour-inline.js"></script>
+  <link rel="stylesheet" href="static/css/contents.css">
 </head>
 <body>
 
@@ -489,8 +490,49 @@
 </section>
 <!-- End youtube video -->
 
+<!--BibTex citation -->
+  <section class="section" id="BibTeX">
+    <div class="container is-max-widescreen content">
+      <div class="bibtex-header">
+        <h2 class="title">BibTeX</h2>
+        <button class="copy-bibtex-btn" onclick="copyBibTeX()" title="Copy BibTeX to clipboard">
+          <i class="fas fa-copy"></i>
+          <span class="copy-text">Copy</span>
+        </button>
+      </div>
+      <pre id="bibtex-code" style="font-size: clamp(0.95rem, 1.35vw, 1.2rem) !important; line-height: 1.5 !important;"><code>@inproceedings{shi2026gpc,
+  title={GPC: Large-Scale Generative Pretraining for Transferable Motor Control},
+  author={Shi, Yi and Jiang, Yifeng and Tessler, Chen and Peng, Xue Bin},
+  booktitle={SIGGRAPH '26 Conference Proceedings},
+  year={2026}
+}</code></pre>
+    </div>
+</section>
+<!--End BibTex citation -->
+
+<section class="section page-contents" id="contents">
+  <div class="container is-max-widescreen"><div class="columns is-centered"><div class="column is-10">
+    <nav class="contents-card" aria-labelledby="contents-title">
+      <div class="contents-heading"><h2 class="title is-4" id="contents-title">Contents</h2><p>Explore the method, results, and parkour demonstrations.</p></div>
+      <table class="contents-table">
+        <caption class="is-sr-only">Navigate to sections of the GPC project page</caption>
+        <thead><tr><th scope="col">Section</th><th scope="col">Explore</th></tr></thead>
+        <tbody>
+          <tr><th scope="row"><a href="#overview">Overview</a></th><td>The GPC framework at a glance</td></tr>
+          <tr><th scope="row"><a href="#skill-quantization">Skill Quantization</a></th><td>Tracking results and comparisons with other methods</td></tr>
+          <tr><th scope="row"><a href="#generative-controller">Generative Controller</a></th><td>Unconditional sampling, robustness, and recovery</td></tr>
+          <tr><th scope="row"><a href="#task-adaptation">Task Adaptation</a></th><td>CoLA, reinforcement learning fine-tuning, and stylization</td></tr>
+          <tr class="contents-parkour"><th scope="row"><a href="#parkour">Parkour</a></th><td><p>Human–scene interaction and zero-shot transfer</p><div class="contents-links"><a href="#parkour-tracking">Tracking</a><a href="#parkour-generation">Unconditional generation</a><a href="#parkour-tasks">Downstream tasks</a></div></td></tr>
+          <tr><th scope="row"><a href="#acknowledgments">Acknowledgments</a></th><td>Collaborators and contributors</td></tr>
+        </tbody>
+      </table>
+    </nav>
+  </div></div></div>
+</section>
+
+
 <!-- Overview -->
-<section class="section">
+<section class="section" id="overview">
   <div class="container is-max-widescreen">
     <div class="columns is-centered has-text-centered">
       <div class="column is-10">
@@ -510,7 +552,7 @@
 <!-- End overview -->
 
 <!-- Skill Quantization -->
-<section class="section hero is-light">
+<section class="section hero is-light" id="skill-quantization">
   <div class="container is-max-widescreen">
     <div class="columns is-centered has-text-centered">
       <div class="column is-10">
@@ -555,7 +597,7 @@
 <!-- End skill quantization -->
 
 <!-- Generative Controller -->
-<section class="section">
+<section class="section" id="generative-controller">
   <div class="container is-max-widescreen">
     <div class="columns is-centered has-text-centered">
       <div class="column is-10">
@@ -601,7 +643,7 @@
 <!-- End generative controller -->
 
 <!-- PEFT / CoLA -->
-<section class="section hero is-light">
+<section class="section hero is-light" id="task-adaptation">
   <div class="container is-max-widescreen">
     <div class="columns is-centered has-text-centered">
       <div class="column is-10">
@@ -673,7 +715,7 @@
       <video data-parkour-video controls muted loop playsinline preload="none" style="width:100%;display:block;border-radius:8px"><source src="static/videos/hsi/parkour_web.mp4?v=2" type="video/mp4"></video>
     </div></div>
     <div class="parkour-inline">
-      <h3 class="title is-4">Tracking</h3><p>Reference motion in green and simulated tracking in blue, shown side by side.</p>
+      <h3 class="title is-4" id="parkour-tracking">Tracking</h3><p>Reference motion in green and simulated tracking in blue, shown side by side.</p>
       <div class="parkour-video-grid"><figure class="parkour-clip"><video data-parkour-video controls muted loop playsinline preload="none" poster="static/parkour/media/motion-13-comparison/poster.jpg" aria-label="Crane Step 001 · Ref / Sim"><source src="static/parkour/media/motion-13-comparison/video.mp4" type="video/mp4"></video><figcaption>Crane Step 001</figcaption></figure>
 <figure class="parkour-clip"><video data-parkour-video controls muted loop playsinline preload="none" poster="static/parkour/media/motion-16-comparison/poster.jpg" aria-label="Dash Vault 001 · Ref / Sim"><source src="static/parkour/media/motion-16-comparison/video.mp4" type="video/mp4"></video><figcaption>Dash Vault 001</figcaption></figure>
 <figure class="parkour-clip"><video data-parkour-video controls muted loop playsinline preload="none" poster="static/parkour/media/motion-21-comparison/poster.jpg" aria-label="Dive Kong 001 · Ref / Sim"><source src="static/parkour/media/motion-21-comparison/video.mp4" type="video/mp4"></video><figcaption>Dive Kong 001</figcaption></figure>
@@ -699,7 +741,7 @@
 <figure class="parkour-clip"><video data-parkour-video controls muted loop playsinline preload="none" poster="static/parkour/media/lafan-jumping/comparison.jpg" aria-label="Jumping"><source src="static/parkour/media/lafan-jumping/comparison.mp4" type="video/mp4"></video><figcaption>Jumping</figcaption></figure>
 <figure class="parkour-clip"><video data-parkour-video controls muted loop playsinline preload="none" poster="static/parkour/media/lafan-get-up-1/comparison.jpg" aria-label="Get up 1"><source src="static/parkour/media/lafan-get-up-1/comparison.mp4" type="video/mp4"></video><figcaption>Get up 1</figcaption></figure>
 <figure class="parkour-clip"><video data-parkour-video controls muted loop playsinline preload="none" poster="static/parkour/media/lafan-get-up-2/comparison.jpg" aria-label="Get up 2"><source src="static/parkour/media/lafan-get-up-2/comparison.mp4" type="video/mp4"></video><figcaption>Get up 2</figcaption></figure><figure class="parkour-clip"><video data-parkour-video controls muted loop playsinline preload="none" poster="static/parkour/media/tracking-dance-v3/poster.jpg" aria-label="Dancing"><source src="static/parkour/media/tracking-dance-v3/video.mp4" type="video/mp4"></video><figcaption>Dancing</figcaption></figure></div>
-      <h3 class="title is-4">Unconditional generation</h3><p>Samples directly from the motion prior, with no task-target conditioning. Each set shares an initial body state and contains four independent 10-second rollouts.</p>
+      <h3 class="title is-4" id="parkour-generation">Unconditional generation</h3><p>Samples directly from the motion prior, with no task-target conditioning. Each set shares an initial body state and contains four independent 10-second rollouts.</p>
       <h4 class="title is-5">Kick / combat start</h4><div class="parkour-video-grid parkour-samples"><figure class="parkour-clip"><video data-parkour-video controls muted loop playsinline preload="none" poster="static/parkour/media/uncond-kick-v4/poster.jpg" aria-label="Kick / combat start · Rollout 1"><source src="static/parkour/media/uncond-kick-v4/video.mp4" type="video/mp4"></video><figcaption>Kick / combat start · Rollout 1</figcaption></figure>
 <figure class="parkour-clip"><video data-parkour-video controls muted loop playsinline preload="none" poster="static/parkour/media/uncond-dynamic-v2-1-2/poster.jpg" aria-label="Kick / combat start · Rollout 2"><source src="static/parkour/media/uncond-dynamic-v2-1-2/video.mp4" type="video/mp4"></video><figcaption>Kick / combat start · Rollout 2</figcaption></figure>
 <figure class="parkour-clip"><video data-parkour-video controls muted loop playsinline preload="none" poster="static/parkour/media/uncond-dynamic-v2-1-3/poster.jpg" aria-label="Kick / combat start · Rollout 3"><source src="static/parkour/media/uncond-dynamic-v2-1-3/video.mp4" type="video/mp4"></video><figcaption>Kick / combat start · Rollout 3</figcaption></figure>
@@ -717,7 +759,7 @@
 <figure class="parkour-clip"><video data-parkour-video controls muted loop playsinline preload="none" poster="static/parkour/media/uncond-dynamic-v2-4-3/poster.jpg" aria-label="Dance / turn start · Rollout 3"><source src="static/parkour/media/uncond-dynamic-v2-4-3/video.mp4" type="video/mp4"></video><figcaption>Dance / turn start · Rollout 3</figcaption></figure>
 <figure class="parkour-clip"><video data-parkour-video controls muted loop playsinline preload="none" poster="static/parkour/media/uncond-dynamic-v2-4-4/poster.jpg" aria-label="Dance / turn start · Rollout 4"><source src="static/parkour/media/uncond-dynamic-v2-4-4/video.mp4" type="video/mp4"></video><figcaption>Dance / turn start · Rollout 4</figcaption></figure></div>
       <h4 class="title is-5">Parkour roll start</h4><div class="parkour-video-grid parkour-samples"><figure class="parkour-clip"><video data-parkour-video controls muted loop playsinline preload="none" poster="static/parkour/media/uncond-parkour-v3-1/poster.jpg" aria-label="Parkour roll start · Rollout 1"><source src="static/parkour/media/uncond-parkour-v3-1/video.mp4" type="video/mp4"></video><figcaption>Parkour roll start · Rollout 1</figcaption></figure><figure class="parkour-clip"><video data-parkour-video controls muted loop playsinline preload="none" poster="static/parkour/media/uncond-parkour-v3-2/poster.jpg" aria-label="Parkour roll start · Rollout 2"><source src="static/parkour/media/uncond-parkour-v3-2/video.mp4" type="video/mp4"></video><figcaption>Parkour roll start · Rollout 2</figcaption></figure><figure class="parkour-clip"><video data-parkour-video controls muted loop playsinline preload="none" poster="static/parkour/media/uncond-parkour-v3-3/poster.jpg" aria-label="Parkour roll start · Rollout 3"><source src="static/parkour/media/uncond-parkour-v3-3/video.mp4" type="video/mp4"></video><figcaption>Parkour roll start · Rollout 3</figcaption></figure><figure class="parkour-clip"><video data-parkour-video controls muted loop playsinline preload="none" poster="static/parkour/media/uncond-parkour-v3-4/poster.jpg" aria-label="Parkour roll start · Rollout 4"><source src="static/parkour/media/uncond-parkour-v3-4/video.mp4" type="video/mp4"></video><figcaption>Parkour roll start · Rollout 4</figcaption></figure></div>
-      <h3 class="title is-4">Downstream parkour tasks</h3><p>CoLA selects skills from the prior. The default run uses regular gravity and friction; the other runs test changes in physics and actuation zero-shot.</p>
+      <h3 class="title is-4" id="parkour-tasks">Downstream parkour tasks</h3><p>CoLA selects skills from the prior. The default run uses regular gravity and friction; the other runs test changes in physics and actuation zero-shot.</p>
       <div class="parkour-video-grid"><figure class="parkour-clip"><video data-parkour-video controls muted loop playsinline preload="none" poster="static/parkour/media/default-training/poster.jpg" aria-label="Default training setting"><source src="static/parkour/media/default-training/video.mp4" type="video/mp4"></video><figcaption>Default training setting</figcaption></figure>
 <figure class="parkour-clip"><video data-parkour-video controls muted loop playsinline preload="none" poster="static/parkour/media/mars_gravity/poster.jpg" aria-label="Mars gravity · 3.71 m/s²"><source src="static/parkour/media/mars_gravity/video.mp4" type="video/mp4"></video><figcaption>Mars gravity · 3.71 m/s²</figcaption></figure>
 <figure class="parkour-clip"><video data-parkour-video controls muted loop playsinline preload="none" poster="static/parkour/media/moon_gravity/poster.jpg" aria-label="Moon gravity · 1.62 m/s²"><source src="static/parkour/media/moon_gravity/video.mp4" type="video/mp4"></video><figcaption>Moon gravity · 1.62 m/s²</figcaption></figure>
@@ -730,7 +772,7 @@
 <!-- End HSI Task -->
 
 <!-- Acknowledgments -->
-<section class="section">
+<section class="section" id="acknowledgments">
   <div class="container is-max-widescreen">
     <div class="columns is-centered has-text-centered">
       <div class="column is-10">
@@ -748,25 +790,7 @@
 
 
 
-<!--BibTex citation -->
-  <section class="section" id="BibTeX">
-    <div class="container is-max-widescreen content">
-      <div class="bibtex-header">
-        <h2 class="title">BibTeX</h2>
-        <button class="copy-bibtex-btn" onclick="copyBibTeX()" title="Copy BibTeX to clipboard">
-          <i class="fas fa-copy"></i>
-          <span class="copy-text">Copy</span>
-        </button>
-      </div>
-      <pre id="bibtex-code" style="font-size: clamp(0.95rem, 1.35vw, 1.2rem) !important; line-height: 1.5 !important;"><code>@inproceedings{shi2026gpc,
-  title={GPC: Large-Scale Generative Pretraining for Transferable Motor Control},
-  author={Shi, Yi and Jiang, Yifeng and Tessler, Chen and Peng, Xue Bin},
-  booktitle={SIGGRAPH '26 Conference Proceedings},
-  year={2026}
-}</code></pre>
-    </div>
-</section>
-<!--End BibTex citation -->
+
 
 
   <footer class="footer">
