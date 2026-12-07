@@ -1121,17 +1121,17 @@
     "title": "Kick / combat start \u00b7 Rollout 1",
     "category": "Unconditional generation",
     "policy": "Unconditional prior",
-    "note": "Selected for dynamic, varied behavior from a larger candidate pool. Identical initial state within each set; independent stochastic sampling; closer individual follow camera.",
+    "note": "Fresh unconditional sample from the exact same saved kick/combat starting state, screened for smooth motion and excessive spinning; frozen prior, no target conditioning.",
     "set": 1,
     "rollout": 1,
     "start_label": "Kick / combat start",
     "duration": 10,
     "width": 1280,
     "height": 720,
-    "url": "media/uncond-dynamic-v2-1-1/video.mp4",
-    "poster": "media/uncond-dynamic-v2-1-1/poster.jpg",
+    "url": "media/uncond-kick-v4/video.mp4",
+    "poster": "media/uncond-kick-v4/poster.jpg",
     "hls": false,
-    "selection_score": 4.587710212463375
+    "selection_score": 2.0366953599330158
   },
   {
     "id": "uncond-1-2",
